@@ -110,6 +110,16 @@
       "permanent": true
     },
     {
+      "source": "/centros/club-escola-de-judo-dojo-cambrils/",
+      "destination": "/centros/c-e-de-judo-dojo-cambrils/",
+      "permanent": true
+    },
+    {
+      "source": "/ca/centres/club-escola-de-judo-dojo-cambrils/",
+      "destination": "/ca/centres/c-e-de-judo-dojo-cambrils/",
+      "permanent": true
+    },
+    {
       "source": "/centros/club-judo-dojo-salou/",
       "destination": "/centros/club-de-judo-salou/",
       "permanent": true

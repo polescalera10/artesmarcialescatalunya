@@ -311,18 +311,6 @@
   "verificado": "2026-10-03"
  },
  {
-  "slug": "club-escola-de-judo-dojo-cambrils",
-  "nombre": "Club Escola de Judo Dojo Cambrils",
-  "tipo": "club",
-  "municipio": "cambrils",
-  "disciplinas": [
-   "judo"
-  ],
-  "fuente": "https://analisi.transparenciacatalunya.cat/resource/qrgc-u7pk.json?n_m_registre=11935",
-  "fuenteTipo": "registro-oficial",
-  "verificado": "2026-10-03"
- },
- {
   "slug": "club-esp-arts-marcials-reus",
   "nombre": "Club Esp. Arts Marcials Reus",
   "tipo": "club",
